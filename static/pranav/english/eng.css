@@ -1,0 +1,17 @@
+h1{font-size:26px;margin:6px 0 6px;line-height:1.2}
+.doc h2{scroll-margin-top:70px}
+.key{background:var(--brand-soft);border-left:4px solid var(--brand);border-radius:8px;padding:10px 12px;margin:10px 0;font-size:15px}
+.tip{background:var(--gold-soft);border-left:4px solid var(--gold);border-radius:8px;padding:10px 12px;margin:12px 0;font-size:15px}
+.box{border:2px solid var(--text);border-radius:6px;padding:12px 14px;margin:10px 0;font-size:15px;background:var(--card)}
+.box .bh{text-align:center;font-weight:800;letter-spacing:.5px;margin-bottom:6px}
+.model{background:var(--bg);border:1px dashed var(--line);border-radius:10px;padding:10px 14px;margin:10px 0}
+.model p{margin:6px 0}
+details.qa{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0;background:var(--card)}
+details.qa summary{font-weight:700;cursor:pointer;list-style:none}
+details.qa summary::before{content:"Q. ";color:var(--brand)}
+details.qa[open] summary{margin-bottom:6px}
+details.qa .a{color:var(--text);font-size:15px}
+details.qa .a::before{content:"Ans. ";font-weight:700;color:var(--ok)}
+.qline{font-style:italic}
+.chnav{display:flex;gap:8px;margin-top:16px}
+.chnav a{flex:1}

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>English · Class XI</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2a0f55">
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="eng.css">
+</head><body>
+<header class="bar"><div class="in"><a class="logo" href="../"><span class="mk">PA</span><span>Pranav <b>Academics</b></span></a><span class="sp"></span><a class="lnk" href="./">English</a></div></header>
+<div class="wrap">
+<div class="top"><div class="crumb"><a href="../">Home</a> › English</div></div>
+<section class="hero"><div class="eyebrow">Class XI · CBSE · Half-yearly</div><h1>English</h1><p>Hornbill, Snapshots, writing skills and grammar for the half-yearly exam.</p><div class="meta"><span class="pillg" data-exam="2026-12-03">Exam <b>Thu 3 Dec</b></span><script>(function(){var e=document.currentScript.previousElementSibling,d=Math.ceil((new Date(e.dataset.exam+"T09:00:00+05:30")-Date.now())/864e5);if(d>=0)e.innerHTML+=" · <b>"+(d===0?"today":d+(d===1?" day":" days")+" left")+"</b>";})();</script></div></section>
+<div class="section">Quick test</div>
+<div class="grid">
+<a class="tile feat" href="quiz.html?c=all"><span class="ic">MCQ</span><div class="bd"><span class="badge b-live">Mixed</span><h3>Full mixed quiz</h3><p id="nall">All chapters + grammar, instant answers</p></div></a>
+<a class="tile" href="quiz.html?c=lit"><span class="ic">LIT</span><div class="bd"><span class="badge b-done">Literature</span><h3>Literature MCQs</h3><p>All prose, poems and Snapshots</p></div></a>
+<a class="tile" href="quiz.html?c=grammar"><span class="ic">GR</span><div class="bd"><span class="badge b-done">Grammar</span><h3>Grammar &amp; writing MCQs</h3><p>Tenses, clauses, voice, narration, formats</p></div></a>
+</div>
+<div id="lists"></div>
+<div class="section">Writing, grammar &amp; reading</div>
+<div class="grid">
+<a class="tile" href="writing.html"><span class="ic">W</span><div class="bd"><span class="badge b-live">Formats</span><h3>Writing skills</h3><p>Classified ad, poster, speech, debate, with model answers</p></div></a>
+<a class="tile" href="grammar.html"><span class="ic">G</span><div class="bd"><span class="badge b-live">Rules</span><h3>Grammar &amp; reading</h3><p>Tenses, clauses, reordering, transformation, comprehension, note-making</p></div></a>
+</div>
+<div class="note">Night-before plan: 1) read "In short" + "Key points" for each chapter, 2) open the short answers, 3) revise the four writing formats, 4) take the full mixed quiz and re-read anything you got wrong.</div>
+<div class="foot"><b>Pranav Academics</b> · English XI</div>
+</div>
+<script src="lit.js"></script><script src="gram.js"></script>
+<script>
+(function(){var L=window.LIT,g={Prose:"Hornbill · Prose",Poem:"Hornbill · Poetry",Snapshots:"Snapshots (supplementary reader)"},h="",n=0;
+Object.keys(g).forEach(function(k){h+='<div class="section">'+g[k]+'</div><div class="grid">';
+L.filter(function(c){return c.kind===k}).forEach(function(c){n+=c.mcq.length;h+='<a class="tile" href="chapter.html?c='+c.id+'"><span class="ic">'+(L.indexOf(c)+1)+'</span><div class="bd"><h3>'+c.title+'</h3><p>'+c.author+' · notes, Q&amp;A, '+c.mcq.length+' MCQs</p></div></a>'});h+='</div>'});
+document.getElementById("lists").innerHTML=h;document.getElementById("nall").textContent=(n+window.GRAM.length)+" questions: all chapters + grammar, instant answers";})();
+</script></body></html>

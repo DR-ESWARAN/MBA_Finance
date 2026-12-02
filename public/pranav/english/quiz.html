@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MCQ Quiz · English XI</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2a0f55">
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="eng.css">
+</head><body>
+<header class="bar"><div class="in"><a class="logo" href="../"><span class="mk">PA</span><span>Pranav <b>Academics</b></span></a><span class="sp"></span><a class="lnk" href="./">English</a></div></header>
+<div class="wrap">
+<div class="top"><div class="crumb"><a href="../">Home</a> › <a href="./">English</a> › <span id="cr">Quiz</span></div></div>
+<div id="out"></div>
+<div class="foot"><b>Pranav Academics</b> · English XI</div>
+</div>
+<script src="lit.js"></script><script src="gram.js"></script>
+<script>
+(function(){
+var c=new URLSearchParams(location.search).get("c")||"all",L=window.LIT,Q=[],name;
+function add(arr,tag){arr.forEach(function(m){var ix=m[1].map(function(_,i){return i});if(!/^(Identify|Passive|Indirect|Reorder)/.test(m[0])){for(var i=ix.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=ix[i];ix[i]=ix[j];ix[j]=t}}Q.push({q:m[0],o:ix.map(function(i){return m[1][i]}),a:ix.indexOf(m[2]),w:m[3],t:tag})})}
+if(c==="grammar"){add(window.GRAM,"Grammar & writing");name="Grammar & writing quiz"}
+else if(c==="all"){L.forEach(function(x){add(x.mcq,x.title)});add(window.GRAM,"Grammar & writing");name="Full mixed quiz"}
+else if(c==="lit"){L.forEach(function(x){add(x.mcq,x.title)});name="All literature MCQs"}
+else{var x=L.find(function(y){return y.id===c})||L[0];add(x.mcq,x.title);name=x.title}
+document.getElementById("cr").textContent=name;
+for(var i=Q.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=Q[i];Q[i]=Q[j];Q[j]=t}
+var k=0,score=0,wrong=[],out=document.getElementById("out");
+function esc(s){return String(s).replace(/</g,"&lt;")}
+function show(){
+ if(k>=Q.length)return done();
+ var q=Q[k],h='<div class="progress"><i style="width:'+(k/Q.length*100)+'%"></i></div><div class="qcard"><div class="qmeta"><span>Q '+(k+1)+' of '+Q.length+'</span><span>Score '+score+'</span></div>';
+ h+='<div class="qmeta" style="color:var(--muted);font-weight:600">'+esc(q.t)+'</div><p class="qtext">'+esc(q.q)+'</p><div class="opts">';
+ q.o.forEach(function(o,n){h+='<button class="opt" data-n="'+n+'"><span class="l">'+"ABCD"[n]+'</span><span>'+esc(o)+'</span></button>'});
+ h+='</div><div id="why"></div></div>';out.innerHTML=h;
+ out.querySelectorAll(".opt").forEach(function(b){b.onclick=function(){pick(+b.dataset.n)}});
+}
+function pick(n){
+ var q=Q[k],bs=out.querySelectorAll(".opt");if(bs[0].disabled)return;
+ bs.forEach(function(b,i){b.disabled=true;if(i===q.a)b.classList.add("right");else if(i===n)b.classList.add("wrong")});
+ if(n===q.a)score++;else wrong.push(q);
+ document.getElementById("why").innerHTML='<div class="why">'+(n===q.a?'<b>Correct.</b> ':'<b style="color:var(--bad)">Not quite.</b> Answer: <b>'+esc(q.o[q.a])+'</b>. ')+esc(q.w)+'</div><div class="nav"><button class="btn" id="nx">'+(k+1<Q.length?"Next":"See score")+'</button></div>';
+ document.getElementById("nx").onclick=function(){k++;show();window.scrollTo(0,0)};
+}
+function done(){
+ var pct=Math.round(score/Q.length*100),h='<div class="qcard score"><div class="big">'+score+' / '+Q.length+'</div><div class="pct">'+pct+'%</div></div>';
+ if(wrong.length){h+='<div class="section">Revise these</div><div class="rv">'+wrong.map(function(q){return '<div class="item w"><b>'+esc(q.q)+'</b><br>Answer: '+esc(q.o[q.a])+'<br><small>'+esc(q.w)+' ('+esc(q.t)+')</small></div>'}).join("")+'</div>'}
+ h+='<div class="nav"><a class="btn" href="">Try again</a><a class="btn ghost" href="./">Back to English</a></div>';out.innerHTML=h;
+}
+show();
+})();
+</script></body></html>
