@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chapter · English XI</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2a0f55">
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="eng.css">
+</head><body>
+<header class="bar"><div class="in"><a class="logo" href="../"><span class="mk">PA</span><span>Pranav <b>Academics</b></span></a><span class="sp"></span><a class="lnk" href="./">English</a></div></header>
+<div class="wrap">
+<div class="top"><div class="crumb"><a href="../">Home</a> › <a href="./">English</a> › <span id="cr">Chapter</span></div></div>
+<div id="out"></div>
+<div class="foot"><b>Pranav Academics</b> · English XI · checked against the NCERT Hornbill and Snapshots texts</div>
+</div>
+<script src="lit.js"></script>
+<script>
+(function(){
+var id=new URLSearchParams(location.search).get("c"),L=window.LIT,i=L.findIndex(function(c){return c.id===id});
+if(i<0)i=0;var c=L[i];
+document.title=c.title+" · English XI";document.getElementById("cr").textContent=c.title;
+function li(a){return "<ul>"+a.map(function(x){return "<li>"+x+"</li>"}).join("")+"</ul>"}
+function qa(a){return a.map(function(x){return '<details class="qa"><summary>'+x[0]+'</summary><div class="a">'+x[1]+'</div></details>'}).join("")}
+var h='<section class="hero"><div class="eyebrow">'+c.kind+' · '+c.book+'</div><h1>'+c.title+'</h1><p>by '+c.author+'</p></section>';
+h+='<div class="doc"><h2>In short</h2><p>'+c.gist+'</p>';
+h+='<h2>Key points</h2>'+li(c.points);
+h+='<h2>Characters</h2>'+li(c.chars.map(function(x){return "<b>"+x[0]+":</b> "+x[1]}));
+h+='<h2>Themes</h2>'+li(c.themes);
+if(c.lines.length)h+='<h2>Important lines</h2>'+c.lines.map(function(x){return '<blockquote><p class="qline">'+x[0]+'</p><p>'+x[1]+'</p></blockquote>'}).join("");
+h+='<h2>Short answers (30–40 words)</h2><p class="sub">Tap a question to see the answer. Try answering in your head first.</p>'+qa(c.short);
+h+='<h2>Long answers (120–150 words)</h2>'+qa(c.long)+'</div>';
+h+='<div class="cta" style="margin-top:14px"><a class="btn" style="width:100%" href="quiz.html?c='+c.id+'">Take the MCQ quiz on this chapter ('+c.mcq.length+')</a></div>';
+var p=L[i-1],n=L[i+1];
+h+='<div class="chnav">'+(p?'<a class="btn ghost" href="?c='+p.id+'">‹ '+p.title.split(":")[0].split("...")[0]+'</a>':'')+(n?'<a class="btn ghost" href="?c='+n.id+'">'+n.title.split(":")[0].split("...")[0]+' ›</a>':'')+'</div>';
+document.getElementById("out").innerHTML=h;window.scrollTo(0,0);
+})();
+</script></body></html>

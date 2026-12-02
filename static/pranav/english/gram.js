@@ -1,0 +1,28 @@
+// Grammar MCQs: [q, opts, correctIdx, why]
+window.GRAM = [
+["She ___ in this school since 2022.",["studies","is studying","has been studying","studied"],2,"'Since' + point of time with an action still continuing: present perfect continuous."],
+["I ___ him yesterday at the market.",["have seen","saw","had seen","see"],1,"'Yesterday' is a finished past time: simple past."],
+["By the time we reached the station, the train ___.",["left","has left","had left","was leaving"],2,"The earlier of two past actions takes the past perfect."],
+["If it ___ tomorrow, the match will be cancelled.",["will rain","rains","rained","is raining"],1,"No 'will' in the if-clause of a first conditional."],
+["The teacher said that the earth ___ round the sun.",["moved","moves","had moved","was moving"],1,"Universal truths stay in the present even after a past reporting verb."],
+["Identify the clause: 'I know that he is honest.'",["Adjective clause","Adverb clause","Noun clause","Main clause"],2,"'that he is honest' is the object of 'know': noun clause."],
+["Identify the clause: 'The boy who won the prize is my cousin.'",["Noun clause","Adjective clause","Adverb clause","Not a clause"],1,"It describes the noun 'boy': adjective (relative) clause."],
+["Identify the clause: 'Although it was raining, we went out.'",["Adverb clause of contrast","Noun clause","Adjective clause","Adverb clause of time"],0,"'Although' shows contrast."],
+["This is the house ___ I was born.",["which","where","who","whom"],1,"'Where' introduces a relative clause about a place."],
+["The man ___ car was stolen went to the police.",["who","whom","whose","which"],2,"'Whose' shows possession."],
+["Passive of 'She is writing a letter':",["A letter is written by her.","A letter is being written by her.","A letter was being written by her.","A letter has been written by her."],1,"Present continuous passive: is/are being + V3."],
+["Passive of 'They will finish the work':",["The work will finish by them.","The work will be finished by them.","The work would be finished by them.","The work is finished by them."],1,"Future passive: will be + V3."],
+["Passive of 'Close the door.'",["The door is closed.","Let the door be closed.","The door was closed.","Let close the door."],1,"Imperative passive: Let + object + be + V3."],
+["Indirect: He said, \"I am tired.\"",["He said that he is tired.","He said that I was tired.","He said that he was tired.","He told that he is tired."],2,"Past reporting verb: am → was; I → he."],
+["Indirect: She said to me, \"Are you ready?\"",["She asked me if I was ready.","She asked me are you ready.","She said me if I am ready.","She asked that I was ready?"],0,"Yes/no question: asked + if/whether + statement order."],
+["Indirect: The teacher said, \"Please sit down.\"",["The teacher said to sit down please.","The teacher requested us to sit down.","The teacher asked that sit down.","The teacher ordered sit down."],1,"Requests: requested + to + V1."],
+["'He was ill, so he stayed at home.' This sentence is:",["Simple","Compound","Complex","Passive"],1,"Two main clauses joined by 'so'."],
+["Complex form of 'Being ill, he stayed at home':",["He was ill and stayed at home.","As he was ill, he stayed at home.","He stayed at home being ill.","He was ill, so stayed home."],1,"Subordinate clause with 'as' makes it complex."],
+["Positive degree of 'Everest is the highest peak in the world':",["No other peak in the world is as high as Everest.","Everest is higher than other peaks.","Everest is very high.","Some peaks are as high as Everest."],0,"Positive: No other... as high as..."],
+["'He is too weak to walk' means:",["He is so weak that he can walk.","He is so weak that he cannot walk.","He is weak but walks.","He walks too weakly."],1,"too...to = so...that + negative."],
+["Reorder: fed / the sparrows / every afternoon / she",["She the sparrows fed every afternoon.","Every afternoon fed she the sparrows.","She fed the sparrows every afternoon.","The sparrows she fed every afternoon."],2,"Subject + verb + object + time."],
+["In note-making, the key to abbreviations should have at least:",["1 abbreviation","2 abbreviations","4 abbreviations","10 abbreviations"],2,"Usually at least four, listed in a key."],
+["A classified advertisement should be about:",["20 words","50 words","150 words","200 words"],1,"About 50 words, in a box, with category heading."],
+["A debate differs from a speech because it:",["has no greeting","takes a side and rebuts opponents","is always shorter","has no conclusion"],1,"Debate: for or against a motion, with rebuttal."],
+["A poster must mention:",["the issuing authority","a reference number","the writer's signature","a date of writing"],0,"Who issued it: club, school, organisation."]
+];
