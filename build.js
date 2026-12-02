@@ -71,7 +71,7 @@ write("index.html", page({
     const n = s.subjects.filter(x => x.live).length;
     const sub = s.status === "live" ? `${n} of ${s.subjects.length} subjects ready` : s.note || "Coming soon";
     return `<a class="tile${s.status === "live" ? " feat" : ""}" href="${s.id}/">${ic("S" + (i + 1))}<div class="bd">${badge(s.status)}<h3>${esc(s.name)}</h3><p>${esc(sub)}</p></div></a>`;
-  }).join("")}</div>`
+  }).join("")}<a class="tile" href="pranav/">${ic("PA")}<div class="bd"><span class="badge b-soon">Setting up</span><h3>Pranav Academics</h3><p>School notes, practice questions and mock tests</p></div></a></div>`
 }));
 
 for (const sem of cat.semesters) {
